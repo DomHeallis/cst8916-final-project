@@ -68,7 +68,7 @@ The web dashboard and backend API were deployed to Azure App Service using GitHu
 ### 6. Repository Links
 
 Link to sensor simulation repository
-https://github.com/DomHeallis/rideau-canal-sensor-simulation
+https://github.com/DomHeallis/rideau-canal-sensor-simulation/tree/dev
 
 Link to web dashboard repository
 https://github.com/DomHeallis/25F_CST8916_Final_Project_Web-Dashboard

@@ -13,7 +13,7 @@
 - **Description:** Complete project documentation, architecture, screenshots, and guides
 
 ### 2. Sensor Simulation Repository
-- **URL:** https://github.com/DomHeallis/rideau-canal-sensor-simulation
+- **URL:** https://github.com/DomHeallis/rideau-canal-sensor-simulation/tree/dev
 - **Description:** IoT sensor simulator code
 
 ### 3. Web Dashboard Repository
